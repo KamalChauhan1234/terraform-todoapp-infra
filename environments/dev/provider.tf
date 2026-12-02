@@ -19,6 +19,10 @@ terraform {
 
 
 
+  
+
+
+
 
 
 provider "azurerm" {
